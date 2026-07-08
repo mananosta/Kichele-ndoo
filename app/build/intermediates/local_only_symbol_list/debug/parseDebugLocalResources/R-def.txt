@@ -1,0 +1,15 @@
+R_DEF: Internal format may change without notice
+local
+color ic_launcher_background
+drawable ic_launcher_foreground
+id autoButton
+id portfolioButton
+id signalButton
+id simulateButton
+id statusView
+id strategyButton
+layout activity_main
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name
+style Theme.KicheleNdoo

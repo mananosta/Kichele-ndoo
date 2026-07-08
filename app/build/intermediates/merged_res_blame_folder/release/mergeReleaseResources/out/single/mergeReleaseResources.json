@@ -1,0 +1,22 @@
+[
+    {
+        "merged": "/home/codespace/.gradle/daemon/8.10.2/com.maziwa.mrefu.app-release-31:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "/home/codespace/.gradle/daemon/8.10.2/com.maziwa.mrefu.app-main-32:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.maziwa.mrefu.app-release-31:/layout_activity_main.xml.flat",
+        "source": "com.maziwa.mrefu.app-main-32:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/home/codespace/.gradle/daemon/8.10.2/com.maziwa.mrefu.app-release-31:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "/home/codespace/.gradle/daemon/8.10.2/com.maziwa.mrefu.app-main-32:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "/home/codespace/.gradle/daemon/8.10.2/com.maziwa.mrefu.app-release-31:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "/home/codespace/.gradle/daemon/8.10.2/com.maziwa.mrefu.app-main-32:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "/home/codespace/.gradle/daemon/8.10.2/com.maziwa.mrefu.app-release-31:/layout_activity_main.xml.flat",
+        "source": "/home/codespace/.gradle/daemon/8.10.2/com.maziwa.mrefu.app-main-32:/layout/activity_main.xml"
+    }
+]
